@@ -5,7 +5,7 @@ a fault someone else introduced, and **write** a small piece of code from a
 blank file. If a week isn't passed, stay on it. If one extra week isn't enough,
 make the task smaller.
 
-## Week 1: Foundations (Jan 4 to 10)
+## Week 1: Foundations (Jan 2 to 10)
 
 - [ ] **Show:** the menu page runs in Docker. `terraform apply` builds the billing alert, network and ECR, and `terraform destroy` removes them.
 - [ ] **Explain:** each line of the Dockerfile, and public vs private subnets.

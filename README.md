@@ -4,7 +4,7 @@ A restaurant website where customers view the menu, build an order, choose
 pickup or delivery, and pay online. It runs in containers on AWS, is built with
 Terraform, and deploys automatically from this repository.
 
-**Status:** planning complete. Build starts January 4, 2027.
+**Status:** planning complete. Build starts January 2, 2027.
 
 ## Goal for week 6
 
@@ -33,7 +33,7 @@ Real payments come after week 6, once the site is safe to launch.
 
 | Week | Dates (2027) | Focus | Result |
 |---|---|---|---|
-| 1 | Jan 4 to 10 | Foundations | Menu page runs in Docker; Terraform creates the billing alert, network and ECR |
+| 1 | Jan 2 to 10 | Foundations | Menu page runs in Docker; Terraform creates the billing alert, network and ECR |
 | 2 | Jan 11 to 17 | Live on AWS | Public page behind a load balancer, deployed by a Git push |
 | 3 | Jan 18 to 24 | Menu and cart | Menu comes from the database; customers can build a cart |
 | 4 | Jan 25 to 31 | Orders and payment | Pickup order paid in Stripe test mode |
