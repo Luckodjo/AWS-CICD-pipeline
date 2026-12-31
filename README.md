@@ -42,8 +42,8 @@ Real payments come after week 6, once the site is safe to launch.
 
 **Week 4 checkpoint:** if the project is behind, delivery moves to after week 6.
 
-**Week 6:** do the long AWS session by Wednesday, February 10, before the
-Valentine's Day weekend.
+**Week 6:** the final AWS session is on Saturday, February 13, the day before
+Valentine's Day.
 
 ## Rules
 
